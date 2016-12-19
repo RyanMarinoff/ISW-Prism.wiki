@@ -1,8 +1,8 @@
 Models:
 
 * [[Product|Product-Model]]
-    * [ParentProduct]
-    * [ChildProduct]
-* [Option]
-* [Category]
-* [Vendor]
+    * [[ParentProduct|Parent-Product-Model]]
+    * [[ChildProduct|Child-Product-Model]]
+* [[Option|Option-Model]]
+* [[Category|Category-Model]]
+* [[Vendor|Vendor-Model]]
