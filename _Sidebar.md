@@ -1,6 +1,6 @@
 Models:
 
-* [Product]
+* [[Product|Product-Model-Overview]]
     * [ParentProduct]
     * [ChildProduct]
 * [Option]
