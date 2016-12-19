@@ -1,3 +1,5 @@
+[[Home|Home]]
+
 # Models:
 
 * [[Product|Product-Model]]
