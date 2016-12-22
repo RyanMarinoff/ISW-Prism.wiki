@@ -3,8 +3,8 @@ The product model represents the products found within the Reyers Volusion websi
 **Note:** This depends on data within Category, Option, and Vendor data
 
 # Structure of the Product class model:
-* List of Category IDs assigned to the shoe **[List/<Category/>] _categoryIDs_**
-* List of Option IDs assigned to the shoe **[List/<Option/>] _optionIDs_**
+* List of Category IDs assigned to the shoe **[List\<Category\>] _categoryIDs_**
+* List of Option IDs assigned to the shoe **[List\<Option\>] _optionIDs_**
 * Product Code **[string] _productCode_**
 * Product Name **[string] _productName_**
 * Date product first displayed **[DateTime] _displayBeginDate_**
