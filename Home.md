@@ -11,9 +11,9 @@ Business has slowed some. There are less product to upload. Sales and advertisin
 As I stumbled a little trying to gain my feet within this project, I have found that Windows Forms is not the method to use. I went with WPF for the windows management. My code was getting messy, hard to manage, and I was seeing it was going to be very difficult to update and change. I had to modulize the code. Separate the GUI from the processing. While doing this, I have streamlined the processing and separated the code. I found a method called MVVM to help organize the code.
 
 ## _Model - View - View Model_
-    * _Model_: The basic representation of the data as objects.
-    * _View_: The display of the data to the user.
-    * _View Model_: The connection between the two, where the _Model_ information is formatted so that the _View_ can display it for the user.
+* _Model_: The basic representation of the data as objects.
+* _View_: The display of the data to the user.
+* _View Model_: The connection between the two, where the _Model_ information is formatted so that the _View_ can display it for the user.
 
 MVVM was missing something, a standard. An easy way to link everything together. Prism was the answer to many of these issues. I know near nothing about Prism. All learning will be displayed within the [Blog](//ryanmarinoff.github.io/ISW-Prism), as well as the updates and changes. Further details and overall organization will be placed here within the Wiki.
 
