@@ -8,6 +8,10 @@ With the first three public functions, you will pass the file location (as a str
 
 This public function will require the data of the options, categories and vendors to be already loaded. Due to this, the file location and a reference to the List of Products, Options, Categories, and Vendors all will be passed. Only the Products will be modified.
 
+ParentProduct is the main item that will need to be passed to the function. This will contain all products that are within the database, including all child products.
+
+First fill in all product information. Then determine if the item is a parent or child product. The database always will list the parent product before the child product. This will be changed within the code in the future to accommodate when this is not true.
+
 ### ProcessCSV
 
 This private function will read the CSV file, determine the headings and data, format it into a Dictionary of string|string, and then return that Dictionary to the caller. This is used within the functions that process the different models.
