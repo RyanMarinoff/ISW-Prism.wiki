@@ -23,13 +23,13 @@ The following fields may or may not stay. The ones starting with '??' are the mo
 Description|Type|Field|CSV Name
 -----------|----|-----|--------
 ?? How many rows to be displayed|**[int]**|**_DisplayRows_**|display_rows
-Display “List Price”|**[bool]**|**_DisplayListPrice_**|display_showlistprice
-Display “You Save”|**[bool]**|**_DisplayYouSave_**|display_showyousave
-* Display “Description Short” **[bool] _displayDescriptionShort_**
-* Display “Availability **[bool] _displayAvailability_**
-* Display the featured products only **[bool] _displayFeaturedProductsOnly_**
-* ??Default sort by **[string] _defaultSortBy_**
-* Category URL Text **[string] _linkTitleTag_**
-* Graphic Placement **[string] _graphicPlacement_**
-* SubCaqtegory Display Mode **[string] _subCategoryDisplayMode_**
-* Number of subcategory display columns **[int] _subCategoryDisplayColumns_**
+Display "List Price"|**[bool]**|**_DisplayListPrice_**|display_showlistprice
+Display "You Save"|**[bool]**|**_DisplayYouSave_**|display_showyousave
+Display "Description Short"|**[bool]**|**_DisplayDescriptionShort_**|display_showdescriptionshort
+Display "Availability"|**[bool]**|**_DisplayAvailablility_**|display_showavailability
+Display the featured products only|**[bool]**|**_DisplayFeaturedProductsOnly_**|display_featuredproductsonly
+?? Default sort by|**[string]**|**_DefaultSortBy_**|default_sortby
+Category URL Text|**[string]**|**_LinkTitleTag_**|link_title_tag
+Graphic Placement|**[string]**|**_GraphicPlacement_**|category_graphic_placement
+Number of subcategory display columns|**[string]**|**_SubCategoryDisplayColums_**|subcategory_displaycolumns_responsive
+SubCategory Display Mode|**[int]**|**_SubCategoryDisplayMode_**|subcategory_displaymode1
