@@ -5,7 +5,7 @@ The product model represents the products found within the Reyers Volusion websi
 # Structure of the Product class model:
 Description|Type|Field|CSV Name
 -----------|----|-----|--------
-Product Code|**[string]**|**_productCode_**|productcode
+Product Code|**[string]**|**_ID_**|productcode
 List of Category IDs assigned to the shoe|**[List\<Category\>]**|**_Categories_**|categoryids
 List of Option IDs assigned to the shoe|**[List\<Option\>]**|**_Options_**|optionids
 Product Name|**[string]**|**_Name_**|productname
