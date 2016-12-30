@@ -1,6 +1,8 @@
-The product model represents the products found within the Reyers Volusion website. The website contains a '[[Parent Product|Parent-Product-Model]]' to represent the item that is ordered. This is what the customer sees when they visit the product page. The '[[Child Product|Child-Product-Model]]' represents the inventory items. With shoes, this will be the size / length combination of the product. Each 'Child Product' is associated with a SKU within the internal database. Currently this data is not available. Only the data from the site will be processed within the program.
+The `Product` model represents the products found within the Reyers Volusion website. The website contains a '[[Parent Product|Parent-Product-Model]]' to represent the item that is ordered. This is what the customer sees when they visit the product page. The '[[Child Product|Child-Product-Model]]' represents the inventory items of shoes, this will be the size / length combination of the product. Each product item is associated with a SKU within the internal database. Currently this data is not available. Only the data from the site will be processed within the program.
 
-**Note:** This depends on data within Category, Option, and Vendor data
+The class is marked as abstract so that the `Product` class is not instantiated. The `ParentProduct` and `ChildProduct` classes are derived from this class.
+
+**Note:** This requires the data within Category, Option, and Vendor data
 
 # Structure of the Product class model:
 Description|Type|Field|CSV Name
